@@ -1,0 +1,61 @@
+name: General Feedback
+description: Submit a suggestion, question or other feedback about f_Member.
+title: "[Feedback]: "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for general questions, suggestions and feedback that are not a bug report or feature request.
+
+  - type: dropdown
+    id: feedback-type
+    attributes:
+      label: Feedback type
+      description: Select the type of feedback you are providing.
+      options:
+        - Question
+        - Suggestion
+        - Usability feedback
+        - Documentation feedback
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Explain your question or provide your feedback.
+      placeholder: Tell us what is on your mind.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant context
+      description: Provide the screen, module or situation this feedback relates to.
+      placeholder: e.g. Membership search, reports, navigation
+
+  - type: textarea
+    id: suggested-change
+    attributes:
+      label: Suggested change or answer
+      description: Describe an improvement you would like or clarify the answer you are looking for.
+
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots or supporting files
+      description: Attach any screenshots or files that provide useful context.
+
+  - type: checkboxes
+    id: sensitive-information
+    attributes:
+      label: Information check
+      description: Please confirm that sensitive information has not been included.
+      options:
+        - label: I have not included passwords, payment details, personal membership records or other sensitive information.
+          required: true

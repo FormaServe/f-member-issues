@@ -1,0 +1,92 @@
+name: Bug Report
+description: Report a problem that is preventing f_Member from working as expected.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please provide enough detail for the issue to be reproduced and investigated.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Give a short description of the problem.
+      placeholder: Tell us what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: where
+    attributes:
+      label: Where did it happen?
+      description: Name the screen, module or function affected.
+      placeholder: e.g. Membership renewal screen
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the problem.
+      placeholder: |
+        1. Go to...
+        2. Select...
+        3. Enter...
+        4. See the problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Describe what happened instead.
+    validations:
+      required: true
+
+  - type: input
+    id: frequency
+    attributes:
+      label: Frequency
+      description: Does the problem happen every time or only occasionally?
+      placeholder: Every time / Occasionally / Once
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Provide the browser, operating system and application version, if known.
+      placeholder: |
+        Browser:
+        Operating system:
+        f_Member version:
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or files
+      description: Attach any screenshots or files that help explain the problem.
+      placeholder: Drag and drop screenshots or files here.
+
+  - type: checkboxes
+    id: sensitive-information
+    attributes:
+      label: Information check
+      description: Please confirm that sensitive information has not been included.
+      options:
+        - label: I have not included passwords, payment details, personal membership records or other sensitive information.
+          required: true

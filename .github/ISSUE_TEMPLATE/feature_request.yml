@@ -1,0 +1,63 @@
+name: Feature Request
+description: Suggest a new capability or improvement for f_Member.
+title: "[Feature]: "
+labels:
+  - feature-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. Please explain what you would like to change and why it would be useful.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+      description: Describe the feature or capability you would like to see.
+      placeholder: I would like f_Member to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Explain the problem this feature would solve or the opportunity it would address.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Who would benefit and how?
+      description: Describe the users or situations that would benefit from this feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Explain how you envisage the feature working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: Describe any existing workarounds or alternative approaches you have considered.
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: Include examples, screenshots or references that illustrate the request.
+
+  - type: checkboxes
+    id: duplicate-check
+    attributes:
+      label: Issue check
+      options:
+        - label: I have searched the existing issues to check whether this feature has already been requested.
+          required: true
